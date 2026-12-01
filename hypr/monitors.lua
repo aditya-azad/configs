@@ -9,7 +9,7 @@ hl.monitor({ output = "", mode = "preferred", position = "auto", scale = omarchy
 
 -- Monitor positions
 hl.monitor({ output = "DP-1", mode = "preferred", position = "0x0", scale = omarchy_monitor_scale })
-hl.monitor({ output = "eDP-2", mode = "preferred", position = "2400x0", scale = omarchy_monitor_scale })
+hl.monitor({ output = "eDP-2", mode = "preferred", position = "2048x0", scale = omarchy_monitor_scale })
 
 -- Configure a specific monitor.
 hl.monitor({ output = "DP-3", mode = "2560x1440@60", position = "0x0", scale = 1.25 })
