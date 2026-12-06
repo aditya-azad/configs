@@ -15,7 +15,19 @@
       ],
       "centerBegin": [
         {
-          "id": "omarchy.indicators"
+          "id": "kenny.nightlight"
+        },
+        {
+          "id": "omarchy.indicators",
+          "items": [
+            "PasswordlessSudo",
+            "PasswordlessLogin",
+            "ScreenRecording",
+            "RemoteSession",
+            "Reminder",
+            "Dnd",
+            "StayAwake"
+          ]
         }
       ],
       "centerEnd": [
