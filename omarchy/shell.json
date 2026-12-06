@@ -93,7 +93,7 @@
     "omarchy.nightlight"
   ],
   "dock": {
-    "visibility": "hidden"
+    "visibility": "off"
   },
   "idle": {
     "lock": 300,
