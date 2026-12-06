@@ -22,7 +22,6 @@ setup_pi() {
     "npm:pi-mcp-adapter",
     "npm:pi-notify",
     "npm:pi-vim",
-    "npm:pi-token-speed",
     "npm:@tintinweb/pi-subagents"
   ],
   "defaultProvider": "openrouter",
