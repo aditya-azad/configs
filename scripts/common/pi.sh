@@ -29,7 +29,7 @@ setup_pi() {
     "$HOME_DIR/code/flashcard-agent/skills",
     "$HOME_DIR/code/papers-agent/skills"
   ],
-  "defaultModel": "z-ai/glm-5.3-flash",
+  "defaultModel": "deepseek/deepseek-v4.1-flash",
   "hideThinkingBlock": true,
   "extensions": ["-builtin:mcp"]
 }
