@@ -21,6 +21,11 @@ pkg_has keepassxc || sudo pacman -S --noconfirm keepassxc
 
 pkg_has calibre || sudo pacman -S --noconfirm calibre
 
+# PDF viewer: Evince, not Papers. Papers dropped the vim h/j/k/l navigation
+# (v49) and the Ctrl+I night-mode toggle; Evince still has both.
+pkg_has evince || sudo pacman -S --noconfirm evince
+xdg-mime default org.gnome.Evince.desktop application/pdf
+
 pkg_has freefilesync-bin || yay -S --noconfirm freefilesync-bin
 
 omarchy plugin add https://github.com/ninepointlabs/omasync.git --enable
