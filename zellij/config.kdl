@@ -528,3 +528,11 @@ show_startup_tips false
 // can be useful for removing wrappers around commands
 // Note: be sure to escape backslashes and similar characters properly
 // post_command_discovery_hook "echo $RESURRECT_COMMAND | sed <your_regex_here>"
+
+// Attention/Inbox (markers, session indicator counts, tray badge, notifications)
+attention {
+    enabled false
+}
+
+// Hide the other/running sessions list in the tab bar and compact bar
+session_indicator false
