@@ -1,6 +1,11 @@
 -- Keep only your personal input overrides here. Uncommented settings below
 -- replace Omarchy's defaults.
 
+-- Slower pointer for this one mouse only (default is 0; range -1.0 to 1.0).
+-- Pinned to the device name, so other mice (now or later) keep the default.
+-- Make it more negative to go slower, closer to 0 to go faster.
+hl.device({ name = "-usb-optical-mouse", sensitivity = -0.4 })
+
 -- Keyboard layout and options.
 -- See https://wiki.hypr.land/Configuring/Basics/Variables/#input
 -- hl.config({
