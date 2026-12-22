@@ -11,18 +11,9 @@ setup_pi() {
 {
   "theme": "omarchy-system",
   "packages": [
-    {
-      "source": "npm:pi-subagents",
-      "extensions": ["./bundle/index.js"],
-      "skills": [],
-      "prompts": []
-    },
-    "npm:@zhushanwen/pi-ask-user",
     "npm:pi-agent-browser-native",
     "npm:pi-mcp-adapter",
-    "npm:pi-notify",
-    "npm:pi-vim",
-    "npm:@tintinweb/pi-subagents"
+    "npm:pi-vim"
   ],
   "defaultProvider": "openrouter",
   "skills": [
