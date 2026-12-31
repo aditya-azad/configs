@@ -17,7 +17,6 @@ setup_pi() {
   ],
   "defaultProvider": "openrouter",
   "skills": [
-    "$HOME_DIR/code/flashcard-agent/skills",
     "$HOME_DIR/code/papers-agent/skills"
   ],
   "defaultModel": "deepseek/deepseek-v4.1-flash",

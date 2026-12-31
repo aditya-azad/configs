@@ -59,3 +59,6 @@ o.bind("SUPER + SHIFT + S", "Screenshot", "omarchy-capture-screenshot")
 -- lock screen
 hl.unbind("SUPER + CTRL + L")
 o.bind("SUPER + SHIFT + SEMICOLON", "Lock system", "omarchy-system-lock")
+
+-- workspace layout (SUPER + L is used for focus right above)
+o.bind("SUPER + Y", "Cycle workspace layout", "omarchy-hyprland-workspace-layout-toggle")

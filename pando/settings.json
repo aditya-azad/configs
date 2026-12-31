@@ -1,0 +1,7 @@
+{
+  "autoname": true,
+  "agent": "pi",
+  "default_agent": "pi",
+  "model": "openrouter/deepseek/deepseek-v4.1-flash",
+  "glyphs": "nerd"
+}
