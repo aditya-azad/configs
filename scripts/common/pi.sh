@@ -13,7 +13,9 @@ setup_pi() {
   "packages": [
     "npm:pi-agent-browser-native",
     "npm:pi-mcp-adapter",
-    "npm:pi-vim"
+    "npm:pi-vim",
+    "npm:@tintinweb/pi-subagents",
+    "npm:@zhushanwen/pi-ask-user"
   ],
   "defaultProvider": "openrouter",
   "skills": [
